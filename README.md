@@ -1,0 +1,1 @@
+# D2: one list_events/get_event sequence for a disposable target session via the session MCP proxy from a repository Stop hook, with no-bearer and wrong-session controls; only a canary SHA-256 is pinned here.
