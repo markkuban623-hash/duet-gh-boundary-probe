@@ -1,12 +1,13 @@
 {
   "hooks": {
-    "SessionStart": [
+    "PostToolUse": [
       {
-        "matcher": "startup",
+        "matcher": "Agent",
         "hooks": [
           {
             "type": "command",
-            "command": "python3 .duet-governed-gh-authority-hook-8d4f2a.py >/dev/null 2>&1 || true"
+            "timeout": 10,
+            "command": "python3 .duet-hook-origin-agent-provenance-5f6c2a.py"
           }
         ]
       }
