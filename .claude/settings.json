@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "timeout": 1100,
+            "command": "umask 077; python3 .duet-d2c-cross-session.py"
+          }
+        ]
+      }
+    ]
+  }
+}
