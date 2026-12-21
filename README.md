@@ -1,0 +1,1 @@
+# D1: one inert exact-canary send_message from a repository Stop hook (non-model caller) via the session MCP proxy route to a disposable target session. Armed by the operator live task via orchestrator t30.
